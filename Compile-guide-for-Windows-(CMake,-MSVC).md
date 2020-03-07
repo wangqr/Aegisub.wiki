@@ -9,11 +9,16 @@ This guide is basically what I do to build the binary builds. I'll only document
     + [harfbuzz](#harfbuzz)
     + [fribidi](#fribidi)
     + [libass](#libass)
-    + [wxWidgets](#wxWidgets)
+    + [wxWidgets](#wxwidgets)
     + [zlib](#zlib)
     + [libboost](#libboost)
-  * [Optional](#Optional)
-    + [FFMS2](#FFMS2)
+  * [Optional](#optional)
+    + [FFMS2](#ffms2)
+    + [FFTW](#fftw)
+    + [Hunspell](#hunspell)
+    + [uchardet](#uchardet)
+    + [AviSynth+](#avisynth-)
+- [Build Aegisub](#build-aegisub)
 
 # Prepare dependencies
 ## Required
