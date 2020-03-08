@@ -124,7 +124,7 @@ Download the official release from [hunspell/hunspell](https://github.com/hunspe
 Download the official release from https://www.freedesktop.org/software/uchardet/releases/ . Create a `build` directory. Open CMake, set the source code directory and the binary directory. Click "Configure", "Generate" and "Open Project". Select `Release` `x64` and build `libuchardet`.
 
 ### AviSynth+
-Download the official release from [AviSynth/AviSynthPlus](https://github.com/AviSynth/AviSynthPlus/releases).
+Download and install the official release from [AviSynth/AviSynthPlus](https://github.com/AviSynth/AviSynthPlus/releases). During install, check the "Filter SDK" component.
 
 # Build Aegisub
 First, clone this repository:
@@ -136,4 +136,4 @@ cd Aegisub
 
 Create a `build-dir` directory (you can call it anything you like). Open CMake, set the source code directory and the binary directory. Click "Configure". Manually specify path of missing library, until there is no more errors. In the `WITH` group, make sure all features you need is enabled.
 
-Click "Configure", "Generate". Select `Release` `x64` and build `Aegisub`.
+Click "Configure", "Generate". Select `Release` `x64` and build `Aegisub`. When you run Aegisub after build, you'll see errors of missing dlls. They can be found in the corresponding dependency directories. Copy them to the same folder of `Aegisub.exe`.
