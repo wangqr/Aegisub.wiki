@@ -12,6 +12,10 @@ To install the dependencies with homebrew, run
 brew install autoconf automake boost ffmpeg ffms2 fftw freetype fribidi gettext icu4c libass lua luarocks m4 pkg-config wxmac
 ```
 
+Some packages are installed as keg-only. You need to either
+* [set environment variables during build](https://github.com/wangqr/Aegisub/blob/dev/.travis.yml#L54-L58), or
+* [force link them](https://github.com/Aegisub/Aegisub/#os-x).
+
 ## Issue with wxOSX
 
 The wxWidgets 3.0 has multiple bugs on macos. You will be able to build and run with wxWidgets, but there will be glitches in the user interface. The most severe one I met was the wxSpinCtrl not showing up. This can be solved by upgrading wxWidgets to 3.1. After you have installed wxmac using homebrew, follow these steps to upgrade it:
