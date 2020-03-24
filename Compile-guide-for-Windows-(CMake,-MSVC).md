@@ -74,6 +74,7 @@ C:\path\to\freetype-windows-binaries\win64\freetype.lib
 C:\path\to\fribidi-x.y.z\build\lib\fribidi.lib
 C:\path\to\harfbuzz-x.y.z\build\Release\harfbuzz.lib
 ```
+Remove `ass_fontconfig.c` from the project. It is not needed on Windows.
 Then build the project.
 
 ### wxWidgets
