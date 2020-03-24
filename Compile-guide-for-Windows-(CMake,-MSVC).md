@@ -31,6 +31,8 @@ Clone the official Windows binary repo: `git clone https://github.com/ubawurinna
 ### icu4c
 Download the official release from [unicode-org/icu](https://github.com/unicode-org/icu/releases). We use the `Win64-MSVC2017.zip` build here. Extract the zip to some proper place.
 
+Go to `lib64/`, copy all `icuXX.lib` to `icuXXd.lib`.
+
 ### libiconv
 Clone kiyolee fork: `git clone https://github.com/kiyolee/libiconv-win-build.git`
 
