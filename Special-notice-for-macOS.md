@@ -13,7 +13,7 @@ brew install autoconf automake boost ffmpeg ffms2 fftw freetype fribidi gettext 
 ```
 
 Some packages are installed as keg-only. You need to either
-* [set environment variables during build](https://github.com/wangqr/Aegisub/blob/dev/.travis.yml#L54-L58), or
+* [set environment variables during build](https://github.com/wangqr/Aegisub/blob/dev/.travis.yml#L71-L75), or
 * [force link them](https://github.com/Aegisub/Aegisub/#os-x).
 
 ## Issue with wxOSX
