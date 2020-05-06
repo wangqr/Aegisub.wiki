@@ -21,12 +21,10 @@ Some packages are installed as keg-only. You need to either
 The wxWidgets 3.0 has multiple bugs on macos. You will be able to build and run with wxWidgets 3.0.x provided by homebrew, but there will be glitches in the user interface. The most severe one I met was the wxSpinCtrl not showing up. This can be solved by upgrading wxWidgets to 3.1. After you have installed wxmac using homebrew, follow these steps to upgrade it:
 
 * Open `/usr/local/Homebrew/Library/Taps/homebrew/homebrew-core/Formula/wxmac.rb` with a text editor
-* Find the line `url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.4/wxWidgets-3.0.4.tar.bz2"`
+* Find the line `url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.5/wxWidgets-3.0.5.tar.bz2"`
 
   Change it to `url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.3/wxWidgets-3.1.3.tar.bz2"`
-* Comment out the following line `sha256 "96157f988d261b7368e5340afa1a0cad943768f35929c22841f62c25b17bf7f0"` by prefixing an `#`
-* Change the following line `revision 2` to `revision 1`
-* Find and comment out `patch :DATA` by prefixing an `#`
+* Comment out the following line `sha256 "8aacd56b462f42fb6e33b4d8f5d40be5abc3d3b41348ea968aa515cc8285d813"` by prefixing an `#`
 * Save and quit text editor
 * Upgrade by running `brew reinstall --build-from-source wxmac`
 
