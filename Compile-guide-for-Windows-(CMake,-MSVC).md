@@ -38,6 +38,8 @@ Clone kiyolee fork: `git clone https://github.com/kiyolee/libiconv-win-build.git
 
 Go to `libiconv-win-build\build-VS2019`, open `libiconv.sln` in Visual Studio. Select `Release` `x64` build in the toolbar. Then build the `dll/libiconv` project.
 
+Copy `libiconv-win-build\build-VS2019\x64\Release\libiconv.lib` to `libiconv-win-build\lib\iconv.lib`.
+
 ### harfbuzz
 Download the official release from [harfbuzz/harfbuzz](https://github.com/harfbuzz/harfbuzz/releases). We use the `.tar.xz` source tarball here. Do not download the win32 build unless you are building x86 build. Extract the tarball to some proper place.
 
