@@ -10,6 +10,7 @@ This page contains some issues I've met when building Aegisub on macos.
 To install the dependencies with homebrew, run
 ```sh
 brew install autoconf automake boost ffmpeg ffms2 fftw freetype fribidi gettext icu4c libass lua luarocks m4 pkg-config wxmac
+brew install hunspell uchardet  # optional
 ```
 
 Some packages are installed as keg-only. You need to either
