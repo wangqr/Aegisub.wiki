@@ -25,15 +25,15 @@ The wxWidgets 3.0 has multiple bugs on macos. You will be able to build and run 
 * Make the following changes:
 ```diff
 diff --git a/Formula/wxmac.rb b/Formula/wxmac.rb
-index d80b02f9e8..42af6fd624 100644
+index 66a123876a..dad72a2f06 100644
 --- a/Formula/wxmac.rb
 +++ b/Formula/wxmac.rb
 @@ -1,10 +1,13 @@
  class Wxmac < Formula
    desc "Cross-platform C++ GUI toolkit (wxWidgets for macOS)"
    homepage "https://www.wxwidgets.org"
--  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.5/wxWidgets-3.0.5.tar.bz2"
--  sha256 "8aacd56b462f42fb6e33b4d8f5d40be5abc3d3b41348ea968aa515cc8285d813"
+-  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.5.1/wxWidgets-3.0.5.1.tar.bz2"
+-  sha256 "440f6e73cf5afb2cbf9af10cec8da6cdd3d3998d527598a53db87099524ac807"
 +  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.3/wxWidgets-3.1.3.tar.bz2"
    head "https://github.com/wxWidgets/wxWidgets.git"
 
@@ -43,7 +43,18 @@ index d80b02f9e8..42af6fd624 100644
 +
    bottle do
      cellar :any
-     sha256 "de27c768e8b52cbe84cb683a487f2fd2dce115aef7f5fb1f5f59c7362da4b5ca" => :catalina
+     sha256 "4fdfe968d1a5cb02e4a7e471da8e2720acd5115a4ea8c4d37e50868ba902dbeb" => :catalina
+@@ -43,8 +46,8 @@ class Wxmac < Formula
+       "--disable-precomp-headers",
+       # This is the default option, but be explicit
+       "--disable-monolithic",
+-      # Set with-macosx-version-min to avoid configure defaulting to 10.5
+-      "--with-macosx-version-min=#{MacOS.version}",
++      # Set macosx-version-min to 10.10 if you are building package for distribution
++      "--with-macosx-version-min=10.10",
+     ]
+
+     system "./configure", *args
 ```
 * Save and quit text editor
 * Upgrade by running `brew reinstall --build-from-source wxmac`
