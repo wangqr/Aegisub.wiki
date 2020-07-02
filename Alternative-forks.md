@@ -11,3 +11,6 @@ Not checked
 
 ### [foolo/Aegisub](https://github.com/foolo/Aegisub)
 Not checked
+
+### [odrling/Aegisub](https://github.com/odrling/Aegisub)
+Not checked
