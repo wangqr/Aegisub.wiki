@@ -68,3 +68,5 @@ package() {
 ```
 
 This uses CMake build and will NOT install the translations properly. If you just want to try this fork, use the `aegisub-git` in AUR instead, and simply change the `source` to `git+https://github.com/wangqr/Aegisub.git`.
+
+Generally, I don't submit my own repository to AUR. If you have time maintaining the PKGBUILD, feel free to submit it to AUR.
