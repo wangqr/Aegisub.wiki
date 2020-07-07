@@ -128,6 +128,8 @@ Download the official release from [hunspell/hunspell](https://github.com/hunspe
 ### uchardet
 Download the official release from https://www.freedesktop.org/software/uchardet/releases/ . Create a `build` directory. Open CMake, set the source code directory and the binary directory. Click "Configure", "Generate" and "Open Project". Select `Release` `x64` and build `libuchardet`.
 
+Copy `src/uchardet.h` to `include/uchardet/uchardet.h`.
+
 ### AviSynth+
 Download and install the official release from [AviSynth/AviSynthPlus](https://github.com/AviSynth/AviSynthPlus/releases). During install, check the "Filter SDK" component.
 
