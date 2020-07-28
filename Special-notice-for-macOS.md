@@ -14,7 +14,7 @@ brew install hunspell uchardet  # optional
 ```
 
 Some packages are installed as keg-only. You need to either
-* [set environment variables during build](https://github.com/wangqr/Aegisub/blob/dev/.travis.yml#L73-L77), or
+* [set environment variables during build](https://github.com/wangqr/Aegisub/blob/dev/.travis.yml#L75-L79), or
 * [force link them](https://github.com/Aegisub/Aegisub/#os-x).
 
 ## Issue with wxOSX
