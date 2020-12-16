@@ -16,3 +16,6 @@ Not checked
 
 ### [odrling/Aegisub](https://github.com/odrling/Aegisub)
 Not checked
+
+### [Ristellise/AegisubDC](https://github.com/Ristellise/AegisubDC)
+Not checked
