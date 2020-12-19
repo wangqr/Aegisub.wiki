@@ -149,4 +149,6 @@ cd Aegisub
 
 Create a `build-dir` directory (you can call it anything you like). Open CMake, set the source code directory and the binary directory. Click "Configure". Manually specify path of missing library, until there is no more errors. In the `WITH` group, make sure all features you need is enabled.
 
+Add `/DUNICODE /D_UNICODE` to `CMAKE_CXX_FLAGS` and `CMAKE_C_FLAGS` to enable Unicode support. Add `/MP` to `CMAKE_CXX_FLAGS` and `CMAKE_C_FLAGS` to enable parallel build for MSVC.
+
 Click "Configure", "Generate". Select `Release` `x64` and build `Aegisub`. When you run Aegisub after build, you'll see errors of missing dlls. They can be found in the corresponding dependency directories. Copy them to the same folder of `Aegisub.exe`.
