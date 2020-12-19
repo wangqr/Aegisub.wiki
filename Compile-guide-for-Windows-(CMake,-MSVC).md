@@ -1,5 +1,7 @@
 This guide is basically what I do to build the binary builds. I'll only document x64 Release build with VS2019 here. This should also work for x86 builds or older version of Visual Studio, just change things accordingly.
 
+Some of these dependencies can be installed with vcpkg. See https://github.com/wangqr/Aegisub/wiki/Get-dependencies-using-vcpkg.
+
 - [Prepare dependencies](#prepare-dependencies)
   * [Required](#required)
     + [CMake](#cmake)
