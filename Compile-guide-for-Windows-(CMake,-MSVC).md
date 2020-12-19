@@ -83,7 +83,7 @@ Remove `ass_fontconfig.c` from the project. It is not needed on Windows.
 Then build the project.
 
 ### wxWidgets
-Download the official release from [wxWidgets/wxWidgets](https://github.com/wxWidgets/wxWidgets/releases). We need `vc14x_Dev.7z` and `vc14x_ReleaseDLL.7z`. Extract both zips to some proper place.
+Download the official release from [wxWidgets/wxWidgets](https://github.com/wxWidgets/wxWidgets/releases). We need `headers.7z`, `vc14x_Dev.7z` and `vc14x_ReleaseDLL.7z`. Extract both zips to some proper place.
 
 ### zlib
 Download the official release from [madler/zlib](https://github.com/madler/zlib/releases) and extract. Open `zlib-x.y.z\contrib\vstudio\vc14\zlibvc.sln`. Select `Release` `x64` and build `zlibvc`.
