@@ -18,6 +18,7 @@ This guide is basically what I do to build the binary builds. I'll only document
     + [Hunspell](#hunspell)
     + [uchardet](#uchardet)
     + [AviSynth+](#avisynth-)
+    + [XAudio2redist](#XAudio2redist)
 - [Build Aegisub](#build-aegisub)
 
 # Prepare dependencies
@@ -132,6 +133,11 @@ Copy `src/uchardet.h` to `include/uchardet/uchardet.h`.
 
 ### AviSynth+
 Download and install the official release from [AviSynth/AviSynthPlus](https://github.com/AviSynth/AviSynthPlus/releases). During install, check the "Filter SDK" component.
+
+### XAudio2redist
+Download the official release from https://www.nuget.org/packages/Microsoft.XAudio2.Redist/ . Extract to some proper directory.
+
+To use XAudio2redist, set `XAUDIO2_REDIST` to ON in CMake.
 
 # Build Aegisub
 First, clone this repository:
