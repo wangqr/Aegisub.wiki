@@ -25,10 +25,10 @@ The wxWidgets 3.0 has multiple bugs on macos. You will be able to build and run 
 * Make the following changes:
 ```diff
 diff --git a/Formula/wxmac.rb b/Formula/wxmac.rb
-index 463bb08543..9bef93ff05 100644
+index 463bb08543..ce7ca4940e 100644
 --- a/Formula/wxmac.rb
 +++ b/Formula/wxmac.rb
-@@ -1,8 +1,8 @@
+@@ -1,10 +1,9 @@
  class Wxmac < Formula
    desc "Cross-platform C++ GUI toolkit (wxWidgets for macOS)"
    homepage "https://www.wxwidgets.org"
@@ -37,9 +37,11 @@ index 463bb08543..9bef93ff05 100644
 +  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.4/wxWidgets-3.1.4.tar.bz2"
 +  sha256 "3ca3a19a14b407d0cdda507a7930c2e84ae1c8e74f946e0144d2fa7d881f1a94"
    license "wxWindows"
-   revision 1
+-  revision 1
    head "https://github.com/wxWidgets/wxWidgets.git"
-@@ -53,8 +53,8 @@ class Wxmac < Formula
+
+   livecheck do
+@@ -53,8 +52,8 @@ class Wxmac < Formula
        "--disable-precomp-headers",
        # This is the default option, but be explicit
        "--disable-monolithic",
