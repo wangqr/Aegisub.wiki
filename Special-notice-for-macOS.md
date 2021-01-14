@@ -21,37 +21,32 @@ Some packages are installed as keg-only. You need to either
 
 The wxWidgets 3.0 has multiple bugs on macos. You will be able to build and run with wxWidgets 3.0.x provided by homebrew, but there will be glitches in the user interface. The most severe one I met was the wxSpinCtrl not showing up. This can be solved by upgrading wxWidgets to 3.1. After you have installed wxmac using homebrew, follow these steps to upgrade it:
 
-* Open `/usr/local/Homebrew/Library/Taps/homebrew/homebrew-core/Formula/wxmac.rb` with a text editor
+* Run `brew edit wxmac` or open `/usr/local/Homebrew/Library/Taps/homebrew/homebrew-core/Formula/wxmac.rb` with a text editor
 * Make the following changes:
 ```diff
 diff --git a/Formula/wxmac.rb b/Formula/wxmac.rb
-index 66a123876a..dad72a2f06 100644
+index 463bb08543..9bef93ff05 100644
 --- a/Formula/wxmac.rb
 +++ b/Formula/wxmac.rb
-@@ -1,10 +1,13 @@
+@@ -1,8 +1,8 @@
  class Wxmac < Formula
    desc "Cross-platform C++ GUI toolkit (wxWidgets for macOS)"
    homepage "https://www.wxwidgets.org"
 -  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.5.1/wxWidgets-3.0.5.1.tar.bz2"
 -  sha256 "440f6e73cf5afb2cbf9af10cec8da6cdd3d3998d527598a53db87099524ac807"
-+  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.3/wxWidgets-3.1.3.tar.bz2"
++  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.4/wxWidgets-3.1.4.tar.bz2"
++  sha256 "3ca3a19a14b407d0cdda507a7930c2e84ae1c8e74f946e0144d2fa7d881f1a94"
+   license "wxWindows"
+   revision 1
    head "https://github.com/wxWidgets/wxWidgets.git"
-
-+  patch do
-+    url "https://github.com/wxWidgets/wxWidgets/commit/53c5ebedca8219fd2c6c7b505c49dfe202286f4c.patch"
-+  end
-+
-   bottle do
-     cellar :any
-     sha256 "4fdfe968d1a5cb02e4a7e471da8e2720acd5115a4ea8c4d37e50868ba902dbeb" => :catalina
-@@ -43,8 +46,8 @@ class Wxmac < Formula
+@@ -53,8 +53,8 @@ class Wxmac < Formula
        "--disable-precomp-headers",
        # This is the default option, but be explicit
        "--disable-monolithic",
 -      # Set with-macosx-version-min to avoid configure defaulting to 10.5
 -      "--with-macosx-version-min=#{MacOS.version}",
-+      # Set macosx-version-min to 10.10 if you are building package for distribution
-+      "--with-macosx-version-min=10.10",
++      # Set macosx-version-min to 10.11 if you are building package for distribution
++      "--with-macosx-version-min=10.11",
      ]
 
      system "./configure", *args
