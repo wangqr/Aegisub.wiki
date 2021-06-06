@@ -25,7 +25,7 @@ The wxWidgets 3.0 has multiple bugs on macos. You will be able to build and run 
 * Make the following changes:
 ```diff
 diff --git a/Formula/wxmac.rb b/Formula/wxmac.rb
-index 463bb08543..ce7ca4940e 100644
+index 4da1be31e8..80b587150b 100644
 --- a/Formula/wxmac.rb
 +++ b/Formula/wxmac.rb
 @@ -1,10 +1,9 @@
@@ -34,24 +34,32 @@ index 463bb08543..ce7ca4940e 100644
    homepage "https://www.wxwidgets.org"
 -  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.5.1/wxWidgets-3.0.5.1.tar.bz2"
 -  sha256 "440f6e73cf5afb2cbf9af10cec8da6cdd3d3998d527598a53db87099524ac807"
-+  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.4/wxWidgets-3.1.4.tar.bz2"
-+  sha256 "3ca3a19a14b407d0cdda507a7930c2e84ae1c8e74f946e0144d2fa7d881f1a94"
++  url "https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.5/wxWidgets-3.1.5.tar.bz2"
++  sha256 "d7b3666de33aa5c10ea41bb9405c40326e1aeb74ee725bb88f90f1d50270a224"
    license "wxWindows"
 -  revision 1
    head "https://github.com/wxWidgets/wxWidgets.git"
-
+ 
    livecheck do
-@@ -53,8 +52,8 @@ class Wxmac < Formula
-       "--disable-precomp-headers",
-       # This is the default option, but be explicit
-       "--disable-monolithic",
--      # Set with-macosx-version-min to avoid configure defaulting to 10.5
--      "--with-macosx-version-min=#{MacOS.version}",
-+      # Set macosx-version-min to 10.11 if you are building package for distribution
-+      "--with-macosx-version-min=10.11",
+@@ -43,7 +42,6 @@ class Wxmac < Formula
+       "--enable-std_string",
+       "--enable-svg",
+       "--enable-unicode",
+-      "--enable-webkit",
+       "--enable-webview",
+       "--with-expat",
+       "--with-libjpeg",
+@@ -57,8 +55,8 @@ class Wxmac < Formula
      ]
-
-     system "./configure", *args
+ 
+     on_macos do
+-      # Set with-macosx-version-min to avoid configure defaulting to 10.5
+-      args << "--with-macosx-version-min=#{MacOS.version}"
++      # Set with-macosx-version-min to 10.11 if you are building package for distribution
++      args << "--with-macosx-version-min=10.11"
+       args << "--with-osx_cocoa"
+     end
+ 
 ```
 * Save and quit text editor
 * Upgrade by running `brew reinstall --build-from-source wxmac`
