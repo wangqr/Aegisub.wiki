@@ -26,7 +26,7 @@ Some of these dependencies can be installed with vcpkg. See https://github.com/w
 # Prepare dependencies
 ## Required
 ### CMake
-Download and install the official release from [https://cmake.org/download/](https://linkify.me/7rZ5p88) . We use the `win64-x64.msi` here.
+Download and install the official release from https://cmake.org/download/ . We use the `win64-x64.msi` here.
 
 ### FreeType
 Clone the official Windows binary repo: `git clone https://github.com/ubawurinna/freetype-windows-binaries.git`
