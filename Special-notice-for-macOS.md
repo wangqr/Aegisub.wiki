@@ -21,6 +21,7 @@ export LDFLAGS="-L/usr/local/opt/gettext/lib -L/usr/local/opt/icu4c/lib"
 export ACLOCAL_PATH="/usr/local/opt/gettext/share/aclocal"
 export PKG_CONFIG_PATH="/usr/local/opt/icu4c/lib/pkgconfig"
 ```
+Replace `/usr/local/opt` with `/opt/homebrew/opt` if on Apple silicon.
 
 # Additional build target on macOS
 
